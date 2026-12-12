@@ -9,19 +9,22 @@ import photo from '../assets/photo.jpg';
   description="CTO, hands-on technical leader, and software engineer. Building products with craft, leading teams with clarity."
 >
   <header>
-    <h1>Renato<br />Molina Toth</h1>
-    <p class="role">Chief Technology Officer & Tech Lead at <a href="https://skillsetter.com" target="_blank" rel="noopener">Skillsetter</a></p>
+    <div>
+      <p class="name">Renato Molina Toth</p>
+      <p class="role">Chief Technology Officer & Tech Lead at <a href="https://skillsetter.com" target="_blank" rel="noopener">Skillsetter</a></p>
+      <h1>I'm a CTO who still builds every day.</h1>
+    </div>
+    <Image src={photo} alt="Portrait of Renato Molina Toth" width={900} loading="eager" />
   </header>
 
   <div class="body">
     <section class="intro">
-      <p>I'm a CTO who still builds every day, just not by typing code anymore. I ship through an AI-driven pipeline built on solid engineering practices and metrics I can actually trust. I set the technical direction, shape the product with the team, and ship right alongside them. At a growing company the CTO wears every hat, and that's exactly how I like it.</p>
+      <p>Just not by typing code anymore. I ship through an AI-driven pipeline built on solid engineering practices and metrics I can actually trust. I set the technical direction, shape the product with the team, and ship right alongside them. At a growing company the CTO wears every hat, and that's exactly how I like it.</p>
       <p>I've been building products since 2011 and leading the teams behind them for most of that time. I've been CTO three times, co-founded a startup, taken hardware from first prototype to mass production, and built a SaaS platform from the ground up. That taught me that <strong>craft</strong> compounds: clean architecture, agile that actually works, and teams that ship with confidence. I'm opinionated about what good software looks like, and I keep the bar high.</p>
       <p>Beyond my own workflow, I'm deep in <strong>AI and LLMs</strong>: putting them into real products, learning where they break, and helping teams adopt them without the hype. I've also built the engineering processes behind <strong>SOC 2</strong> compliance, the kind that make security audits boring. The good kind of boring.</p>
     </section>
 
     <aside>
-      <Image src={photo} alt="Portrait of Renato Molina Toth" width={480} loading="eager" />
       <dl>
         <div>
           <dt>Based in</dt>
@@ -45,13 +48,43 @@ import photo from '../assets/photo.jpg';
 </Base>
 
 <style>
-  .role {
-    margin-top: 1.5rem;
+  header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+    align-items: end;
+    gap: 3rem;
+    padding-top: clamp(2.5rem, 6vw, 4rem);
+  }
+
+  header :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .name {
     font-family: var(--display);
-    font-size: clamp(1.15rem, 2.4vw, 1.45rem);
-    font-weight: 500;
-    line-height: 1.3;
-    letter-spacing: -0.01em;
+    font-size: clamp(1.6rem, 3.4vw, 2.25rem);
+    font-weight: 800;
+    font-stretch: 118%;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--accent);
+  }
+
+  .role {
+    margin-top: 0.4rem;
+    font-family: var(--display);
+    font-size: 1.05rem;
+    line-height: 1.35;
+    color: var(--muted);
+  }
+
+  h1 {
+    padding-top: 1.75rem;
+    font-size: clamp(2.5rem, 6.4vw, 4.6rem);
+    text-wrap: balance;
   }
 
   .body {
@@ -79,15 +112,6 @@ import photo from '../assets/photo.jpg';
     line-height: 1.4;
   }
 
-  aside :global(img) {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 4px;
-  }
-
-  dl { margin-top: 1.5rem; }
-
   dl div {
     padding: 0.65rem 0;
     border-top: 1px solid var(--rule);
@@ -102,17 +126,10 @@ import photo from '../assets/photo.jpg';
   }
 
   @media (max-width: 52rem) {
+    header { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    header :global(img) { max-width: 24rem; }
     .body { grid-template-columns: minmax(0, 1fr); }
-
-    aside {
-      order: -1;
-      display: grid;
-      grid-template-columns: 7.5rem minmax(0, 1fr);
-      gap: 1.25rem;
-      align-items: start;
-    }
-
-    dl { margin-top: 0; }
+    aside { order: -1; }
     dl div:first-child { border-top: 0; padding-top: 0; }
   }
 </style>
