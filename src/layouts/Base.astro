@@ -34,7 +34,7 @@ const links = [
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div class="page">
@@ -50,22 +50,22 @@ const links = [
       *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
       :root {
-        --bg: #edf0ee;
-        --ink: #15231f;
-        --muted: #55645f;
-        --rule: #cdd5d1;
-        --accent: #0a7355;
-        --display: 'Bricolage Grotesque', system-ui, sans-serif;
-        --text: 'Source Serif 4', Georgia, serif;
+        --bg: #f3f4f9;
+        --ink: #131a3a;
+        --muted: #586085;
+        --rule: #d0d5e6;
+        --accent: #b93d0a;
+        --display: 'Archivo', system-ui, sans-serif;
+        --text: 'Archivo', system-ui, sans-serif;
       }
 
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #0e1513;
-          --ink: #e4eae7;
-          --muted: #94a39d;
-          --rule: #26322e;
-          --accent: #62d1aa;
+          --bg: #0f1630;
+          --ink: #e8eaf5;
+          --muted: #9aa3c4;
+          --rule: #283258;
+          --accent: #ffa05c;
         }
       }
 
@@ -76,8 +76,8 @@ const links = [
         background: var(--bg);
         color: var(--ink);
         font-family: var(--text);
-        font-size: 1.125rem;
-        line-height: 1.65;
+        font-size: 1.0625rem;
+        line-height: 1.6;
         -webkit-font-smoothing: antialiased;
       }
 
@@ -129,10 +129,11 @@ const links = [
       h1 {
         padding-top: clamp(3.5rem, 9vw, 6rem);
         font-family: var(--display);
-        font-size: clamp(3.25rem, 11vw, 7rem);
-        font-weight: 700;
-        line-height: 0.92;
-        letter-spacing: -0.045em;
+        font-size: clamp(2.5rem, 10vw, 6.5rem);
+        font-weight: 800;
+        font-stretch: 118%;
+        line-height: 0.95;
+        letter-spacing: -0.035em;
       }
     </style>
   </body>
